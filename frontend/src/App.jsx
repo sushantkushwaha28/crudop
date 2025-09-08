@@ -1,11 +1,13 @@
 import React from 'react'
 import './index.css'
+import Navbar from './components/Navbar'
+import TableList from './components/TableList'
+
 const App = () => {
   return (
     <div>
-      <h1 className="text-3xl font-bold underline text-center text-blue-500">
-        Hello world!
-      </h1>
+      <Navbar />
+    <TableList />
     </div>
   )
 }
